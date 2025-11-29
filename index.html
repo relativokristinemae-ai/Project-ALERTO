@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROJECT ALERTO</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Roboto', sans-serif;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+</style>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 40px;
+            background-color: rgb(255, 255, 255); 
+            color: black;
+            font-size: 14px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        .actual-logo {
+            width: 130px; 
+            height: auto; 
+            margin-right: 20px; 
+            margin-top: -5px; 
+        }
+        .project-alerto-text {
+            font-family: "Poppins", sans-serif;
+            font-weight: 800;
+            line-height: 1; 
+            color: #1a1a1a; 
+            margin-left: 60px;
+        }
+        .project-alerto-text .project {
+            font-size: 45px; 
+            font-weight: 800;
+            margin-right: 5px;
+        }
+        .project-alerto-text .alerto {
+            color: #e50914; 
+            font-size: 45px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+        .nav-links {
+            flex-grow: 1; 
+            text-align: right;
+            padding-right: 10%;
+            margin-left: 50px;
+        }
+        .nav-links a {
+            color: #333;
+            text-decoration: none;
+            margin-left: 20px;
+            padding-bottom: 5px;
+            transition: color 0.3s;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        .nav-links a:hover,
+        .nav-links .active {
+            color: #e50914; 
+            border-bottom: 2px solid #e50914;
+        }
+         .report-button {
+              background-color: #e50914;
+              color: white;
+              border: none;
+              padding: 10px 20px;
+              text-transform: uppercase;
+              font-weight: 700;
+              cursor: pointer;
+              transition: background-color 0.3s;
+              display: inline-block;      
+              text-align: center;          
+              border-radius: 5px; 
+         }
+        .report-button:hover {
+            background-color: #c40810;
+        }
+        .main-banner {
+            position: relative;
+            height: 100vh; 
+            width: 100%;
+            background-image: url("mainbanner.jpg.png");
+            background-size: cover; 
+            background-repeat: no-repeat;
+            background-position: center;
+            display: flex;
+            
+        }
+        .main-banner-content {
+            position: absolute;
+            top: 50%;
+            left: 40px;
+            transform: translateY(-50%);
+            z-index: 2; 
+            max-width: 600px;
+        }
+        .main-banner-content h1 {
+            font-size: 50px;
+            color:white;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.2;
+            border-left: 5px solid #e50914;
+            padding-left: 15px;
+        }
+
+        .main-banner-content p {
+            font-size: 18px;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-bottom: 30px;
+        }
+        .main-banner-content a {
+            text-decoration: none;
+            padding: 12px 25px;
+            font-weight: 700;
+            margin-right: 15px;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+
+        .btn-red {
+            background-color: #e50914;
+            color: white;
+            font-weight: 500;
+            border: 2px solid #e50914;
+            padding: 10px 25px;          
+            border-radius: 5px;          
+            cursor: pointer;             
+            display: inline-block;   
+        }
+
+        .btn-red:hover {
+            background-color: #ff000d;
+        }
+
+        .btn-transparent {
+           background-color: transparent;
+           color: white;
+           border: 2px solid #a3a3a3;
+           padding: 10px 25px;           
+           border-radius: 5px;           
+           cursor: pointer;
+           display: inline-block;       
+        }
+        .btn-transparent:hover {
+            background-color: rgba(33, 32, 32, 0.573);
+        }
+        section {
+            border: none;
+            padding: 0;
+            margin: 0;
+        }
+        .section-divider {
+            width: 100%;
+            height: 10px;
+            background-color: #ff0000;
+            margin: 0;
+        }
+        .about-section,
+        .our-goals-section, 
+        .news-section,
+        .content-section {
+           background-color: rgb(255, 255, 255);
+           padding: 40px;
+        }
+        .about-top-title {
+            font-family:Arial, Helvetica, sans-serif;
+            font-size: 35px;
+            font-weight: 850;
+            color: #e50914;
+            margin-top: 0;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            margin-left: 1px;
+            margin-top: -10px; 
+        }
+        .about-container {
+            margin-top: 0px;
+            display: flex;
+            align-items: flex-start;
+            width: 100%;
+            gap: 50px; 
+        }
+        .about-text {
+           flex: 2.5;
+           background-color: #d8cbcb2b;
+           padding: 20px 40px; 
+           color: rgb(0, 0, 0);
+        }
+        .about-text *:first-child {
+           margin-top: 0 !important;
+        }
+        .about-text *:last-child {
+           margin-bottom: 0 !important;
+        }
+        .about-text h2 {
+            color: rgb(0, 0, 0);
+            font-size: 22.61px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 900;
+            margin-bottom: 15px;
+            margin-top: 20px; 
+        }
+        .about-text p {
+            line-height: 1.7;
+            margin: 0 0 12px 0; 
+            font-size: 16px;
+            font-family:'Times New Roman', Times, serif;
+        }
+        .about-images {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            height: 100%;
+        }
+        .about-images img {
+           width: 100%;
+           flex: 1;
+           object-fit: cover;
+        }
+        .our-goals {
+           padding: 60px 40px;
+        }
+        #goals {
+           scroll-margin-top: 80px;
+        }
+        .our-goals h1 {
+           text-align: left;
+           font-size: 40px;
+           font-weight: 900;
+           color: #e50914;
+           margin-bottom: 30px;
+           font-family:Arial, Helvetica, sans-serif;
+        }
+        .goals-container {
+          display: flex;
+          justify-content: center;
+        }
+        .goal-box {
+          background: whitesmoke;
+          padding: 20px 40px;
+          border-radius: 0px;
+          width: 100%;
+          max-width: 1400px;
+          margin: 0 auto;
+          display: flex;
+          gap: 40px;
+        }
+        .goal-text {
+            flex: 2;  
+        }
+        .goal-text p {
+          font-size: 18px;
+          color: #000000;
+          margin: 8px 0;
+          line-height: 1.6;
+          font-family:'Times New Roman', Times, serif;
+          align-items: center; 
+        }
+        .goal-image {
+          flex: 1;                  
+          display: flex;
+          justify-content: center;
+          align-items: flex-start;
+        }
+        .goal-image img {
+          width: 100%;
+          max-width: 600px;
+          height: 100%;
+          max-height: 350px;
+          object-fit: cover;
+        }
+        .news-alert h2 {
+            font-size: 40px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 900;
+            color: red;
+            margin-top: 5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }        
+        .news-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 25px;
+          max-width: 1200px;
+          margin: auto;
+        }
+        .news-card {
+          background: #ffffff;
+          border-radius: 12px;
+          overflow: hidden;
+          text-decoration: none;
+          color: black;
+          box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+          transition: transform 0.25s ease, box-shadow 0.25s ease;
+          display: flex;
+          flex-direction: column;
+        }
+        .news-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+        }
+        .news-card img {
+          width: 100%;
+          height: 220px;
+          object-fit: cover;
+        }
+        .news-info {
+          padding: 15px 18px;
+        }
+        .news-info h3 {
+          font-size: 18px;
+          font-weight: 800;
+          margin-bottom: 8px;
+          color: #111;
+          letter-spacing: 0.5px;
+          line-height: 1.3;
+        }
+       .news-info p {
+          font-size: 14px;
+          color: #444;
+          line-height: 1.5;
+        }
+          @media (max-width: 900px) {
+            .news-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        }
+
+          @media (max-width: 600px) {
+            .news-grid {
+           grid-template-columns: 1fr;
+        }
+
+        .news-alert h2 {
+        font-size: 30px;
+        text-align: center;
+        }
+        }
+        .footer {
+          background: rgba(255, 0, 0, 0.96);
+          color: rgb(255, 255, 255);
+          padding: 50px;
+          display: flex;
+          justify-content: space-between;
+          flex-wrap: wrap;
+        }
+        .footer-left h2 {
+          font-size: 35px;
+          color: white;
+          font-family: Verdana, Geneva, Tahoma, sans-serif;
+          font-weight: 900;
+          margin-bottom: 5px;
+        }
+        .footer-bottom {
+          width: 100%;
+          text-align: center;
+          margin-top: 25px;
+          opacity: 0.7;
+          font-size: 14px;
+        }
+        #footer {
+          scroll-margin-top: 200px; 
+        }
+        .popup-toggle {
+          display: none;
+        }
+        .popup {
+          position: fixed;
+          top: 0; left: 0;
+          width: 100%; height: 100%;
+          background: rgba(0,0,0,0.6);
+          display: none;
+          justify-content: center;
+          align-items: center;
+          padding: 20px;
+          z-index: 9999;
+        }
+        .popup-box {
+          background: white;
+          padding: 25px 35px;
+          border-radius: 8px;
+          max-width: 500px;
+          width: 100%;
+        }
+        .popup-toggle:checked + .popup {
+          display: flex; 
+        }
+        .popup-input {
+           width: 100%;
+           height: 150px;
+           padding: 10px;
+           border-radius: 5px;
+           border: 1px solid #aaa;
+           resize: none;
+           margin-top: 10px;
+        }
+        .popup-buttons {
+           margin-top: 15px;
+           display: flex;
+           justify-content: flex-end;
+           gap: 10px;
+        }
+        .popup-submit {
+           background-color: #e50914;
+           color: white;
+           border: none;
+           padding: 10px 18px;
+           border-radius: 5px;
+           font-weight: 700;
+           cursor: pointer;
+        }
+        .popup-submit:hover {
+           background-color: #c40810;
+        }
+        .popup-close {
+           background-color: #888;
+           color: white;
+           padding: 10px 18px;
+           border-radius: 5px;
+           font-weight: 700;
+           cursor: pointer;
+        }
+        .popup-close:hover {
+           background-color: #666;
+        }
+        #report-popup:not(:checked) ~ .popup .popup-box #reportReset {
+           display: block;
+        }
+        #feedback-popup:not(:checked) ~ .popup .popup-box #feedbackReset {
+           display: block;
+        }
+        #report-popup:checked ~ .report-popup-box {
+           display: flex;
+        }
+        #feedback-popup:checked ~ .feedback-popup-box {
+           display: flex;
+        }
+        #report-popup:not(:checked) ~ .report-popup-box #reportReset {
+           display: block;
+        }
+        #feedback-popup:not(:checked) ~ .feedback-popup-box #feedbackReset {
+           display: block;
+        }
+</style>
+</head>
+
+<body>
+    <input type="checkbox" id="report-popup" class="popup-toggle">
+    <input type="checkbox" id="feedback-popup" class="popup-toggle">
+    <div class="popup report-popup-box">
+        <div class="popup-box">
+            <h2>Report an Issue</h2>
+
+            <form id="reportForm" action="https://formsubmit.co/muhunuyi@mailgolem.com" method="POST">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://google.com">
+
+                <label class="popup-label">What would you like to report?</label>
+                <textarea name="message" class="popup-input" required
+                    placeholder="All reports submitted through this form will remain strictly confidential."></textarea>
+
+                <button type="reset" id="reportReset" hidden></button>
+
+                <div class="popup-buttons">
+                    <button type="submit" class="popup-submit">Submit</button>
+                    <label for="report-popup" class="popup-close">Close</label>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="popup feedback-popup-box">
+        <div class="popup-box">
+            <h2>Send Feedback</h2>
+
+            <form id="feedbackForm" action="https://formsubmit.co/muhunuyi@mailgolem.com" method="POST">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://google.com">
+
+                <label class="popup-label">Your feedback matters to us.</label>
+                <textarea name="feedback" class="popup-input" required
+                    placeholder="Write your feedback here..."></textarea>
+
+                <button type="reset" id="feedbackReset" hidden></button>
+
+                <div class="popup-buttons">
+                    <button type="submit" class="popup-submit">Submit</button>
+                    <label for="feedback-popup" class="popup-close">Close</label>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+</body>
+
+<header class="navbar">
+    <div class="logo-container">
+        <img src="https://scontent.fmnl45-2.fna.fbcdn.net/v/t1.15752-9/583000674_1549409449519315_4643042283443516938_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=9f807c&_nc_eui2=AeEtkaa2ETg6cnYy1msbJhvDgHeZ1n3KlQCAd5nWfcqVAG5OIHfIurSPI2ap8n5514T4aqsc6s251ncAKdQXTDJH&_nc_ohc=gBynOiMpmjkQ7kNvwGK7ezS&_nc_oc=Adm9_nnXWnaFIxviN1KQ9bt4-gK7fGy5ZKhmBDhHQR9V2DTr9YfzzfwiBIBB4nv6TRk&_nc_zt=23&_nc_ht=scontent.fmnl45-2.fna&oh=03_Q7cD3wE3GturCNqDdL9RMYvUM7taL5Hnh0HziVJnS6TDoG8x9A&oe=694B62DA" alt="Project Build ALERTO Logo" class="actual-logo">
+        
+        <div class="project-alerto-text">
+            <span class="project">PROJECT</span>
+            <span class="alerto">ALERTO</span>
+        </div>
+    </div>
+
+    <nav class="nav-links">
+
+        <a href="#home" class="active">HOME</a>
+        <a href="#about">ABOUT </a>
+        <a href="#goals">GOALS</a>
+        <a href="#news">NEWS ALERT</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+    <label for="report-popup" class="report-button">REPORT ROADS</label>
+</header>
+
+<div id="home" class="main-banner">
+    <div class="main-banner-content">
+        <h1>PROJECT ALERTO<br> Build. Check. Report. Your Voice Can Fix Our Roads.</h1>
+        <p>Public Funds. Public Roads. Public Voice.</p>
+        <div class="main-banner-buttons">
+            <label for="report-popup" class="btn btn-red">START A REPORT NOW</label>
+            <label for="feedback-popup" class="btn btn-transparent">SEND A FEEDBACK</label>
+        </div>
+    </div>
+</div>
+
+<div class="section-divider"></div>
+<section id="about" class="about-section">
+
+    <h1 class="about-top-title">INFRASTRUCTURE WATCH: BUILD • CHECK • REPORT</h1>
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <h2>What is Infrastructure Watch, and why does “Build, Check, Report” matter?</h2>
+            <p style="text-indent: 30px;">
+                Infrastructure Watch helps people stay aware of how roads and public projects are built using our taxes.
+                “Build, Check, Report” is a simple reminder that projects should be built properly, we should check their
+                quality, and we should report anything that looks wrong. This protects our money and ensures our community
+                gets safe, reliable infrastructure.
+            </p>
+
+            <h2>Is your community getting the infrastructure it deserves?</h2>
+            <p style="text-indent: 50px;">
+                This question is more important now than ever. Across the Philippines, many communities face issues such as
+                deteriorating roads just months after completion, long-delayed construction works, sudden budget increases,
+                and projects that remain unfinished despite large funds being allocated. These concerns show why citizens
+                need to stay informed and involved.
+            </p>
+
+            <p style="text-indent: 50px;">
+                This is where <strong>Project ALERTO</strong> comes in an advocacy that empowers every Filipino to Aware,
+                Listen, Evaluate, Report, Track, and Oversee public works projects. Inspired by the daily experiences of
+                students walking on cracked sidewalks, parents commuting on uneven roads, and families depending on safe
+                transportation, Project ALERTO encourages people to stay alert, voice concerns, and act when something
+                doesn't feel right.
+            </p>
+
+            <p style="text-indent: 50px;">
+                At its core, this advocacy believes that public infrastructure should never be rushed, ignored, or corrupted.
+                By giving citizens a simple and accessible way to monitor projects and report issues, Project ALERTO
+                transforms frustration into action and helps communities safeguard the proper use of public funds. It's not
+                just about checking construction, it's about protecting lives, demanding quality, fighting misuse of funds,
+                and building a future where Filipinos can trust the places they walk, drive, and live in. Project ALERTO is a
+                reminder that when people come together to watch, care, and act, our communities become stronger, safer, and
+                more empowered.
+            </p>
+
+            <h2>Why should we know where our money goes?</h2>
+           <p style="text-indent: 50px;">
+                Because public road projects are funded by our taxes. When we aren't aware, poor-quality infrastructure,
+                overpricing, delays, and possible fund misuse can happen without anyone noticing issues that many Filipino
+                communities experience today. By staying informed, we help ensure that budgets aren't wasted, roads are built
+                properly, and our community gets the high-quality infrastructure it truly deserves.
+            </p>
+
+        </div>
+
+        <div class="about-images">
+            <img src="road.jpg">
+            <img src="content.jpg">
+            <img src="badroad.jpg">
+        </div>
+
+    </div>
+
+</section>
+<div class="section-divider"></div>
+<section id="goals" class="our-goals">
+    <h1>OUR GOALS</h1>
+    <div class="goals-container">
+        <div class="goal-box">
+            <div class="goal-text">
+            <p>• To help people understand where their taxes are being used and ensure that every peso is put to good use.</p>
+            <p>• To stand against corruption by encouraging honesty, transparency, and accountability in public projects.</p>
+            <p>• To empower citizens to speak up, observe their surroundings, and report anything that looks wrong or unsafe.</p>
+            <p>• To make sure roads, bridges, and public facilities are built properly, safely, and with genuine care for the community.</p>
+            <p>• To encourage everyone to take part in monitoring construction projects so delays, overpricing, and substandard work can be prevented.</p>
+            <p>• To strengthen the connection between communities and local projects, reminding people that they have the right to know and the power to act.</p>
+            <p>• To build a safer, fairer future where Filipinos can trust the places they walk, drive, and live in.</p>
+            </div>
+
+            <div class="goal-image">
+              <img src="floodcontrol.jpg" alt="Flood control in Philippines">
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="section-divider"></div>
+<section id="news" class="related news-section">
+    <div class="news-alert">
+        <h2>NEWS ALERT</h2>
+    </div>
+
+    <div class="news-grid">
+
+        <a href="https://www.youtube.com/watch?v=ob29NEyY-kY" target="_blank" class="news-card">
+            <img src="https://i.ytimg.com/vi/ob29NEyY-kY/maxresdefault.jpg" alt="News Video">
+            <div class="news-info">
+                <h3>House Lawmakers Deny Involvement in Flood Control Kickbacks</h3>
+                <p>Officials respond to allegations during a congressional hearing regarding irregularities in flood control projects.</p>
+            </div>
+        </a>
+
+        <a href="https://www.youtube.com/watch?v=jy9BW5GyFWE" target="_blank" class="news-card">
+            <img src="https://i.ytimg.com/vi/jy9BW5GyFWE/maxresdefault.jpg" alt="News Video">
+            <div class="news-info">
+                <h3>Heavy Traffic Expected After Collapse of Pigattan Bridge</h3>
+                <p>Motorists advised to take alternate routes following structural failure in Alcala, Cagayan.</p>
+            </div>
+        </a>
+
+        <a href="https://www.youtube.com/watch?v=X7FhDNBW1Cw" target="_blank" class="news-card">
+            <img src="https://i.ytimg.com/vi/X7FhDNBW1Cw/maxresdefault.jpg" alt="News Video">
+            <div class="news-info">
+                <h3>Senate Hearing Heats Up Over Funding Issues</h3>
+                <p>Senators engage in a heated exchange as discussions intensify over alleged budget misuse.</p>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<div class="section-divider"></div>
+<footer id="contact" class="footer">
+    <div class="footer-left">
+        <h2>Project ALERTO</h2>
+            <p>Working together for safer roads and better infrastructure in the future.<br>Building Awareness, Breaking Corruption</p>
+        </div>
+
+    <div class="footer-right">
+            <h3>Contact Us</h3>
+            <p>Email: projectalertoofficial@gmail.com</p>
+            <p>Twitter / IG / FB: @ProjectALERTOPH</p>
+        </div>
+    <div class="footer-bottom">
+            ©2025 Project Alerto — All Rights Reserved - Created by Relativo, Banaag, Furto, Ligutan - IT 1109
+        </div>
+</footer>
+</body>
+</html>
